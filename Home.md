@@ -2,7 +2,7 @@
 
  - Writing Style
  - Sentence Segmentation
-  - Philipp
+     - Philipp
  - Tokenization and Stemming
  - POS Tagging
  - Most Frequent Adjectivesfor each Rating
