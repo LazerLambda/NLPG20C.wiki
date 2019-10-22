@@ -1,12 +1,15 @@
 # Data Analysis
 
  - Writing Style
+     - Group
  - Sentence Segmentation
      - Philipp
  - Tokenization and Stemming
+     - Gantari
  - POS Tagging
- - Most Frequent Adjectivesfor each Rating
-
+     - Sharon
+ - Most Frequent Adjectives for each Rating
+     - Stella
 # <Adjective, Noun> Pair Summarizer
   - Philipp
 # Application
