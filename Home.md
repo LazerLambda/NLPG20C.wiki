@@ -14,4 +14,5 @@
   - Philipp
   - Janaki
 # Application
-  - Stella, Gantari
+  - Stella
+  - Gantari
