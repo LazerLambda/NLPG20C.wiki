@@ -12,4 +12,6 @@
      - Stella
 # <Adjective, Noun> Pair Summarizer
   - Philipp
+  - Janaki
 # Application
+  - Stella, Gantari
