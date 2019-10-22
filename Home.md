@@ -8,5 +8,5 @@
  - Most Frequent Adjectivesfor each Rating
 
 # <Adjective, Noun> Pair Summarizer
-  - Philipp
+     - Philipp
 # Application
